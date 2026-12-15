@@ -15,7 +15,7 @@ const parts = {
     windows: {
         title: "Windows",
         image: "windows.jpg",
-        description: "The windows allow the driver to see the road and everything around the car. They also help protect passengers from wind, rain, and outside objects."
+        description: "The windows allow the driver to see the road and everything around the car. They also help protect passengers from wind, rain, and outside objects. The windows were added in 1940."
     },
 
     wheels: {
