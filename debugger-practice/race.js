@@ -1,14 +1,13 @@
-let racerXs = [0, 4, 8];
-let moves = [7, 4, 2];
-
-for (let round = 1; round <= 3; round++) {
-  for (let i = 0; i < racerXs.length; i++) {
-    racerXs[i] += moves[i];
-    if (racerXs[i] > 12) {
-      moves[round - 1] -= 1;
-    }
-  }
+function drawRacer(x, y){
+  rect(x+8,y+12,10);
+  circle(x+8,y+12,10);
 }
 
-console.log("Positions:", racerXs);
-console.log("Moves:", moves);
+function setup(){
+  createCanvas(300,200)
+  drawRacer(40,50)
+  drawRacer(100,100)
+}
+function keyPressed(){
+  
+}
